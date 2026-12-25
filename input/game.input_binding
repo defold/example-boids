@@ -1,0 +1,11 @@
+key_trigger { input: KEY_SPACE action: "pause" }
+key_trigger { input: KEY_R action: "reset" }
+key_trigger { input: KEY_T action: "threaded" }
+key_trigger { input: KEY_C action: "cohesion" }
+key_trigger { input: KEY_UP action: "more" }
+key_trigger { input: KEY_DOWN action: "less" }
+key_trigger { input: KEY_H action: "hud" }
+key_trigger { input: KEY_ESC action: "quit" }
+mouse_trigger { input: MOUSE_BUTTON_1 action: "orbit" }
+mouse_trigger { input: MOUSE_WHEEL_UP action: "zoom_in" }
+mouse_trigger { input: MOUSE_WHEEL_DOWN action: "zoom_out" }

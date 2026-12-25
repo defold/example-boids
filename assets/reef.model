@@ -1,0 +1,3 @@
+name: "reef"
+mesh: "/assets/reef.glb"
+materials { name: "surface" material: "/assets/reef.material" }

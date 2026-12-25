@@ -1,0 +1,3 @@
+name: "boids"
+instances { id: "scene" prototype: "/main/main.go" }
+instances { id: "reef" prototype: "/assets/reef.go" }
